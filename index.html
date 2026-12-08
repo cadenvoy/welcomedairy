@@ -758,7 +758,7 @@ const colorObj = id => COLORS.find(c => c.id === id);
 const shapeObj = id => SHAPES.find(s => s.id === id);
 
 // 图片资源统一放在同目录下的 image 文件夹
-const imgSrc = (color, shape) => `image/${color}_${shape}.png`;
+const imgSrc = (color, shape) => `${color}_${shape}.png`;
 
 const WEEK_CHARS = '日一二三四五六';
 
